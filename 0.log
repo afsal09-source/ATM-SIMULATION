@@ -1,0 +1,41 @@
+2025-11-03T07:16:02.489Z [INFO] ----------------------invoke generate_upgrade_plan_for_java_project----------------------
+2025-11-03T07:16:02.490Z [INFO] [Tool.invoke]({name: generate_upgrade_plan_for_java_project, input: {
+  "projectPath": "c:\\rohit\\ATM-Simulation",
+  "targetJavaVersion": "21"
+}}).
+2025-11-03T07:16:02.492Z [INFO] [Plan.tryStartTask]({tool:generate_upgrade_plan_for_java_project, nextTask:{type:undefined, tool:undefined}}
+2025-11-03T07:16:02.493Z [INFO] [Plan.tryStartTask]: no next task, create new one.
+2025-11-03T07:16:02.494Z [INFO] [Plan.createTaskAtStart]({tool: generate_upgrade_plan_for_java_project, input: {
+  "projectPath": "c:\\rohit\\ATM-Simulation",
+  "targetJavaVersion": "21",
+  "sessionId": "20251103071602"
+}}).
+2025-11-03T07:16:02.495Z [INFO] [Plan.tryStartTask]: starting task generatePlan
+2025-11-03T07:16:02.496Z [INFO] [Task.start](): Starting task generatePlan
+2025-11-03T07:16:02.498Z [INFO] [Task.start](1): Started task generatePlan
+2025-11-03T07:16:02.503Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2025-11-03T07:16:53.661Z [INFO] Copilot user info:{
+  "access_type_sku": "free_limited_copilot",
+  "analytics_tracking_id": "097e7c952e76ff9b4e9b8361f3caa33e",
+  "assigned_date": "2025-09-11T20:05:19+05:30",
+  "can_signup_for_limited": false,
+  "chat_enabled": true,
+  "copilot_plan": "individual",
+  "organization_login_list": [],
+  "organization_list": [],
+  "limited_user_quotas": {
+    "chat": 450,
+    "completions": 4000
+  },
+  "limited_user_subscribed_day": 11,
+  "limited_user_reset_date": "2025-11-11",
+  "monthly_quotas": {
+    "chat": 500,
+    "completions": 4000
+  }
+}
+2025-11-03T07:16:53.663Z [WARN] "GitHub Copilot app modernization - upgrade for Java" and its tools are only available for GitHub Copilot "Pro", "Pro+", "Business" and "Enterprise" plans.
+2025-11-03T07:16:53.664Z [ERROR] [Tool.invoke] error occurs when invoking tool generate_upgrade_plan_for_java_project: UnsupportedCopilotPlanError: "GitHub Copilot app modernization - upgrade for Java" and its tools are only available for GitHub Copilot "Pro", "Pro+", "Business" and "Enterprise" plans.. Please upgrade your GitHub Copilot plan to use this feature or upgrading this project using other tools you prefer..
+2025-11-03T07:16:53.666Z [INFO] [Task.complete](1): Completing task generatePlan
+2025-11-03T07:16:53.668Z [INFO] ----------------------invoked generate_upgrade_plan_for_java_project----------------------
+2025-11-03T07:16:53.669Z [INFO] [Task.complete](1): Completed task generatePlan
